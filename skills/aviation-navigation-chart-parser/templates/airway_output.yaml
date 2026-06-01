@@ -1,0 +1,62 @@
+warning: "NOT FOR REAL-WORLD NAVIGATION. Verify against current official aviation publications."
+source:
+  title: null
+  file_name: null
+  source_date: null
+  issuing_authority: null
+  page: null
+  extraction_notes: []
+human_readable_summary:
+  text: "unknown"
+  unknowns: []
+airway:
+  airway_id: null
+  airway_type: "unknown"
+  directionality: "unknown"
+  fir_uir: null
+  airspace_class: null
+  confidence: "low"
+segments:
+  - sequence: null
+    from: null
+    to: null
+    course_outbound_deg: null
+    course_inbound_deg: null
+    course_reference: "unknown"
+    distance_nm: null
+    mea_ft: null
+    moca_ft: null
+    mra_ft: null
+    maa_ft: null
+    minimum_crossing_altitude_ft: null
+    changeover_point_nm: null
+    direction: "unknown"
+    reporting: "unknown"
+    direction_restrictions:
+      raw: null
+      parsed: null
+      confidence: "low"
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+waypoints:
+  - identifier: null
+    type: "unknown"
+    coordinates:
+      raw: null
+      latitude_deg: null
+      longitude_deg: null
+      format: "unknown"
+      confidence: "low"
+    navaid:
+      type: null
+      frequency:
+        value: null
+        unit: null
+      channel: null
+    confidence: "low"
+validation:
+  status: "not_checked"
+  issues: []
+

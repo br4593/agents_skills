@@ -1,0 +1,79 @@
+warning: "NOT FOR REAL-WORLD NAVIGATION. Verify against current official aviation publications."
+source:
+  title: null
+  file_name: null
+  source_date: null
+  issuing_authority: null
+  page: null
+  extraction_notes: []
+human_readable_summary:
+  text: "unknown"
+  unknowns: []
+airport:
+  identifier:
+    icao: null
+    iata: null
+    local: null
+  name: null
+  city: null
+  country: null
+  elevation_ft: null
+  arp_coordinates:
+    raw: null
+    latitude_deg: null
+    longitude_deg: null
+    format: "unknown"
+    confidence: "low"
+  magnetic_variation: null
+  confidence: "low"
+frequencies:
+  - type: "unknown"
+    name: null
+    value_mhz: null
+    value_khz: null
+    hours: null
+    notes: null
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+runways:
+  - designator: null
+    length_ft: null
+    width_ft: null
+    surface: null
+    lighting: null
+    bearing_deg: null
+    bearing_reference: "unknown"
+    threshold_coordinates:
+      raw: null
+      latitude_deg: null
+      longitude_deg: null
+      format: "unknown"
+      confidence: "low"
+    displaced_threshold_ft: null
+    elevation_ft: null
+    slope: null
+    declared_distances:
+      toda_ft: null
+      tora_ft: null
+      asda_ft: null
+      lda_ft: null
+    notes: []
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+taxiways:
+  - identifier: null
+    notes: []
+    confidence: "low"
+hotspots:
+  - identifier: null
+    description: null
+    location: null
+    confidence: "low"
+validation:
+  status: "not_checked"
+  issues: []
+

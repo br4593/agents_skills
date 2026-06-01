@@ -1,0 +1,42 @@
+warning: "NOT FOR REAL-WORLD NAVIGATION. Verify against current official aviation publications."
+source:
+  title: null
+  file_name: null
+  source_date: null
+  issuing_authority: null
+  page: null
+  extraction_notes: []
+human_readable_summary:
+  text: "unknown"
+  unknowns: []
+waypoints:
+  - identifier: null
+    name: null
+    type: "unknown"
+    coordinates:
+      raw: null
+      latitude_deg: null
+      longitude_deg: null
+      format: "unknown"
+      confidence: "low"
+    usage:
+      airport: null
+      procedure: null
+      airway: null
+      role: "unknown"
+    navaid:
+      type: null
+      frequency:
+        value: null
+        unit: null
+      channel: null
+      dme: null
+      magnetic_variation: null
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+validation:
+  status: "not_checked"
+  issues: []
+

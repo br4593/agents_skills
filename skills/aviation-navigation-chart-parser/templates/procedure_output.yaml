@@ -1,0 +1,124 @@
+warning: "NOT FOR REAL-WORLD NAVIGATION. Verify against current official aviation publications."
+source:
+  title: null
+  file_name: null
+  source_date: null
+  issuing_authority: null
+  page: null
+  extraction_notes: []
+human_readable_summary:
+  text: "unknown"
+  unknowns: []
+procedure:
+  name: null
+  type: "unknown"
+  airport_identifier: null
+  airport_name: null
+  runway: null
+  navigation_spec: "unknown"
+  approach_type: null
+  final_approach_course_deg: null
+  course_reference: "unknown"
+  charted_requirements: []
+  confidence: "low"
+navaids:
+  - identifier: null
+    name: null
+    type: null
+    frequency:
+      value: null
+      unit: null
+    channel: null
+    coordinates:
+      raw: null
+      latitude_deg: null
+      longitude_deg: null
+      format: "unknown"
+      confidence: "low"
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+fixes:
+  - identifier: null
+    role: "unknown"
+    coordinates:
+      raw: null
+      latitude_deg: null
+      longitude_deg: null
+      format: "unknown"
+      confidence: "low"
+    altitude_constraint:
+      raw: null
+      type: null
+      altitude_ft: null
+      altitude_upper_ft: null
+      confidence: "low"
+    speed_constraint:
+      raw: null
+      type: null
+      speed_kt: null
+      applies_to: null
+      confidence: "low"
+    confidence: "low"
+legs:
+  - sequence: null
+    leg_type: "unknown"
+    from: null
+    to: null
+    instruction: null
+    course_deg: null
+    course_reference: "unknown"
+    heading_deg: null
+    distance_nm: null
+    altitude_constraint:
+      raw: null
+      type: null
+      altitude_ft: null
+      altitude_upper_ft: null
+      confidence: "low"
+    speed_constraint:
+      raw: null
+      type: null
+      speed_kt: null
+      applies_to: null
+      confidence: "low"
+    notes: []
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+holding_patterns:
+  - fix: null
+    inbound_course_deg: null
+    course_reference: "unknown"
+    turn_direction: null
+    leg_time_min: null
+    leg_distance_nm: null
+    minimum_altitude_ft: null
+    maximum_altitude_ft: null
+    maximum_speed_kt: null
+    phase: "unknown"
+    notes: []
+    confidence: "low"
+missed_approach:
+  raw_text: null
+  initial_climb_altitude_ft: null
+  route: []
+  holding_pattern: null
+  communications: []
+  confidence: "low"
+frequencies:
+  - type: "unknown"
+    name: null
+    value_mhz: null
+    value_khz: null
+    notes: null
+    validation:
+      status: "not_checked"
+      issues: []
+    confidence: "low"
+validation:
+  status: "not_checked"
+  issues: []
+
