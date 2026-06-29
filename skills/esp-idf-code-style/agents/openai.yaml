@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP-IDF Code Style"
+  short_description: "Audit and fix code to ESP-IDF style"
+  default_prompt: "Use $esp-idf-code-style to audit and fix this code for ESP-IDF style compliance."
