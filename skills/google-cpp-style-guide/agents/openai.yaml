@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google C/C++ Style Guide"
+  short_description: "Review and fix C/C++ to Google style"
+  default_prompt: "Use $google-cpp-style-guide to review and fix this C or C++ code for Google style compliance."
