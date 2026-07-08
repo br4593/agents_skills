@@ -1,0 +1,7 @@
+interface:
+  display_name: "Embedded Mentor"
+  short_description: "Mentor for embedded systems and products"
+  default_prompt: "Use $embedded-mentor to teach me an embedded systems topic and review my design choices."
+
+policy:
+  allow_implicit_invocation: true

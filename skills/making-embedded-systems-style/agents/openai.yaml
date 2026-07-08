@@ -1,4 +1,0 @@
-interface:
-  display_name: "Making Embedded Systems Style"
-  short_description: "Design and review robust embedded firmware"
-  default_prompt: "Use $making-embedded-systems-style to design or review this embedded system and its firmware."
