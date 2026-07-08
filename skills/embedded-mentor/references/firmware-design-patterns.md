@@ -2,6 +2,15 @@
 
 Use this reference for code architecture, module design, firmware implementation, and pattern selection.
 
+## Contents
+
+- Module Boundary Rules
+- Useful Embedded Patterns
+- Execution Model Selection
+- Driver API Shape
+- Firmware Test Strategy
+- Code Smells
+
 ## Module Boundary Rules
 
 - Put board-specific pin, clock, and peripheral selections in a board layer.
