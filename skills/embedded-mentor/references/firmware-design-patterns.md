@@ -86,6 +86,18 @@ This often avoids broad locks while keeping concurrency explicit.
 
 Choose the simplest model that meets measured latency, power, and maintainability requirements.
 
+## Peripheral Communication Review
+
+Before implementing or reviewing a bus driver, define:
+
+- electrical layer: voltage, pullups, termination, distance, idle state, and speed;
+- transaction layer: framing, chip select/addressing, command/response shape, endian, CRC/checksum, and timeout;
+- ownership layer: which module owns the bus, DMA channel, FIFO, buffer, and callback;
+- recovery layer: stuck bus, missing device, overrun, partial transfer, retry, reset, and error counters;
+- observability layer: logic-analyzer decode, GPIO timing marks, counters, and diagnostic commands.
+
+Use FIFO or DMA only after the ownership and completion rules are explicit. DMA adds buffer lifetime, cache coherency, alignment, half/full completion, abort, and error-path complexity.
+
 ## Driver API Shape
 
 Prefer APIs that expose product intent and failure behavior:
@@ -108,6 +120,14 @@ sensor_status_t sensor_read(sensor_sample_t *sample);
 ```
 
 Clarify whether functions block, can be called from ISR context, are thread-safe, and preserve data on failure.
+
+For file-like, stream-like, or bus-like devices, define the semantics before copying an `open`, `close`, `read`, `write`, or `ioctl` shape:
+
+- ownership of handles and buffers;
+- blocking, timeout, and partial-transfer behavior;
+- whether reads consume data or peek;
+- what errors are retryable;
+- what state remains valid after a timeout, reset, or bus fault.
 
 ## Firmware Test Strategy
 

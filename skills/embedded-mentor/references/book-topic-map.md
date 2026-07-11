@@ -1,6 +1,8 @@
 # Book Topic Map
 
-Use this reference when routing a user's request to the right embedded mentor workflow or checking whether the skill covers the main ideas from `making_embedded_systems.pdf`.
+Use this reference when routing a user's request to the right embedded mentor workflow or checking whether the skill covers the main ideas inspired by Elecia White's *Making Embedded Systems*, 2nd edition.
+
+For chapter-level summaries and teaching angles, read `book-chapter-summaries.md`.
 
 ## Chapter-to-Skill Routing
 
@@ -23,7 +25,7 @@ Use this reference when routing a user's request to the right embedded mentor wo
 
 ## Repeated Teaching Artifacts
 
-The PDF repeatedly uses these artifacts. Prefer them when they fit the user's problem:
+The book's structure emphasizes these artifacts. Prefer them when they fit the user's problem:
 
 - Context diagram: system boundary and external actors.
 - Hardware/software block diagram: physical parts, buses, ownership.
@@ -39,5 +41,6 @@ The PDF repeatedly uses these artifacts. Prefer them when they fit the user's pr
 ## Skill Expansion Boundaries
 
 - Keep book-derived material as paraphrased methods, not long source excerpts.
+- Do not depend on a bundled PDF or copy protected source text into answers or references.
 - Use current datasheets, reference manuals, schematics, errata, and vendor docs for real hardware details.
 - Use scripts for repeatable calculations; use references for judgment-heavy workflows.

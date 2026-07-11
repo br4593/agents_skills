@@ -55,6 +55,13 @@ Check active polarity, connector orientation, protection, and test points.
 4. Wrap board-specific details behind a named product API.
 5. Test active-high and active-low behavior explicitly.
 
+## Register and Board-Mapping Lab
+
+- Identify whether a register is read-only, write-only, read/write, write-one-to-clear, set/clear alias, or requires an unlock sequence.
+- Prefer atomic set/clear registers where available instead of read-modify-write on shared hardware state.
+- Capture board facts in one mapping layer: port, pin, mux, active polarity, reset state, pull resistor, drive strength, and product name.
+- Test board revisions separately; do not let application logic depend on raw pin numbers or register layouts.
+
 ## Button and Debounce Lab
 
 - Observe the raw signal on a scope or logic analyzer when possible.
@@ -79,6 +86,7 @@ For UART, SPI, I2C, or similar:
 - decode transactions with a logic analyzer if available;
 - add timeout and bus recovery behavior;
 - check framing, endian, CRC/checksum, and register auto-increment behavior.
+- define who owns chip select, transaction framing, retries, and error counters.
 
 ## Diagnostic Command Lab
 

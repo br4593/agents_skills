@@ -12,6 +12,24 @@ Use this reference when diagnosing embedded failures, reviewing a debugging plan
 6. Instrument with the least timing disturbance.
 7. Fix at the owning layer and add regression coverage or a diagnostic.
 
+## Evidence Intake Checklist
+
+Ask for only the items that can change the next debugging step:
+
+```text
+Target MCU/SoC and board revision:
+SDK, toolchain, optimization level, and RTOS:
+Firmware version, build flags, and linker/map file:
+Exact symptom and reproduction sequence:
+Power source, rails, reset cause, and fault registers:
+Relevant schematic pages, datasheets, and errata:
+Logs, counters, trace buffer, scope, or logic-analyzer captures:
+Minimal code around the failing owner module and its callers:
+Recent changes and conditions that make the symptom disappear:
+```
+
+If the user has no evidence yet, give the smallest measurement or instrumented build that would rule out the largest set of causes.
+
 ## Timing Bugs
 
 Evidence to collect:

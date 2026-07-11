@@ -14,6 +14,12 @@ Start with constraints and success criteria:
 
 Convert vague goals into measurable budgets.
 
+Before selecting parts or writing firmware, define:
+
+- what must be true for a prototype, engineering sample, production unit, and field update;
+- what failure modes are acceptable, degraded, unsafe, or service-requiring;
+- what evidence proves the product works: tests, measurements, logs, calibration data, and acceptance limits.
+
 ## System Views
 
 Create only the views needed for the decision:
@@ -35,6 +41,7 @@ For part selection and circuit review:
 - Check pullups, pin multiplexing, boot straps, reset, decoupling, crystal requirements, ESD/protection, and connector pinout.
 - Confirm bus electrical requirements: I2C pullup sizing, SPI mode and speed, UART levels, USB routing, ADC source impedance, motor driver current and thermal limits.
 - Capture firmware-visible hardware facts in board definitions: pin mapping, active polarity, bus address/chip select, ADC scale, calibration constants, and power controls.
+- Treat component choice as a requirements decision: availability, lifecycle, package, power, accuracy, calibration, firmware complexity, and testability all matter.
 
 ## Bring-Up Sequence
 

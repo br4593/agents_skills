@@ -59,6 +59,19 @@ Define before coding:
 
 Use `scripts/fixed_point.py` to estimate integer/fraction bits and quantization error. Use lookup tables when computation is expensive, input range is bounded, and memory cost is acceptable. Add interpolation only when the error budget requires it.
 
+## Algorithm and Math Review
+
+For averages, filters, control, sensor conversion, and approximations, ask for:
+
+- sample rate and window length;
+- accuracy versus precision requirement;
+- maximum input, output, and intermediate values;
+- allowed latency and CPU budget;
+- overflow, saturation, rounding, and reset behavior;
+- representative test vectors, including extremes and noisy data.
+
+Prefer simpler integer math only when the range and error budget prove it is safe. For expensive operations, consider factoring polynomials, replacing constant division with multiply/shift after error analysis, lookup tables, or interpolation.
+
 ## Timer Math
 
 Timer setup depends on input clock, prescaler, counter width, compare semantics, and whether counting is zero-based.
@@ -78,6 +91,13 @@ Power design needs measured current per mode and time spent in each mode:
 - fault and recovery.
 
 Use `scripts/power_budget.py` for average current and battery-life estimates. Then validate with real current measurement on representative hardware with debug artifacts removed.
+
+Measurement cautions:
+
+- Account for meter burden voltage when measuring current in series.
+- Capture both steady-state current and short high-current events such as radio transmit, flash write, motor start, and wakeup.
+- Measure the product hardware, not only a development board with LEDs, USB bridges, and high-Iq regulators.
+- Track wake frequency; frequent short wakeups can dominate energy even when sleep current is low.
 
 ## Low-Power Review
 

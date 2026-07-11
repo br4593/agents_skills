@@ -11,13 +11,30 @@ import sys
 def read_modes(path: str) -> list[dict[str, float | str]]:
     source = sys.stdin if path == "-" else open(path, newline="", encoding="utf-8")
     with source:
+        reader = csv.DictReader(source)
+        required = {"current_ma", "duration_ms"}
+        fields = set(reader.fieldnames or [])
+        missing = sorted(required - fields)
+        if missing:
+            raise ValueError(
+                "CSV must include columns: mode,current_ma,duration_ms "
+                f"(missing: {', '.join(missing)})"
+            )
+
         rows = []
-        for row in csv.DictReader(source):
+        for line_number, row in enumerate(reader, start=2):
+            try:
+                current_ma = float(row["current_ma"])
+                duration_ms = float(row["duration_ms"])
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f"invalid numeric value on CSV line {line_number}") from exc
+            if current_ma < 0 or duration_ms < 0:
+                raise ValueError(f"current_ma and duration_ms must be non-negative on CSV line {line_number}")
             rows.append(
                 {
                     "mode": row.get("mode", "").strip() or "unnamed",
-                    "current_ma": float(row["current_ma"]),
-                    "duration_ms": float(row["duration_ms"]),
+                    "current_ma": current_ma,
+                    "duration_ms": duration_ms,
                 }
             )
         return rows
@@ -30,7 +47,15 @@ def main() -> int:
     parser.add_argument("--usable-percent", type=float, default=80.0, help="Usable battery capacity percentage")
     args = parser.parse_args()
 
-    rows = read_modes(args.csv)
+    if args.battery_mah is not None and args.battery_mah <= 0:
+        parser.error("battery capacity must be positive")
+    if args.usable_percent <= 0 or args.usable_percent > 100:
+        parser.error("usable percent must be > 0 and <= 100")
+
+    try:
+        rows = read_modes(args.csv)
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     if not rows:
         parser.error("no rows found")
 
