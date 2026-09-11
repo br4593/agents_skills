@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create 3D Print Model"
+  short_description: "Create models, previews, print guides, and assembly manuals"
+  default_prompt: "Use $create-3d-print-model to create a printable model in a new folder with editable sources, print files, a preview, instructions tailored to its use and my printer, and a graphical assembly manual when applicable."
